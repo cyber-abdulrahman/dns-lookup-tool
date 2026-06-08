@@ -17,6 +17,7 @@ google.com
 Output:
 
 Domain: google.com
+
 IP Address: 142.250.xxx.xxx
 
 ## Technologies Used
